@@ -38,3 +38,15 @@ Furthermore, SHIKOKU INU's renounced contract ensures that the development team 
 Finally, we believe that SHIKOKU INU has a long road of global reach ahead. With the growing popularity of decentralized finance and the increasing adoption of cryptocurrencies, SHIKOKU INU is well-positioned to capture a significant share of the market. As more people realize the benefits of using decentralized currencies, we expect to see a surge in demand for SHIK tokens, driving up its value and market capitalization.
 
 In conclusion, SHIKOKU INU is a cryptocurrency that offers investors a unique combination of decentralization, security, and affordability. Its 0% tax policy, renounced contract, and decentralized nature make it a highly attractive investment opportunity in today's cryptocurrency market. We invite you to join us on this exciting journey and invest in SHIKOKU INU today.
+
+# The Private Key Game
+
+With the necessary background information covered. We now delve into the core experiment of Shikoku
+Inu, the answer to a question posed in 2021, ”What would happen if we gave everyone the keys to the
+kingdom?”
+The development wallet for Shikoku Inu has a public address:
+0xedd21c1e7DC8c207BA6e135DEb8d54324F C88d2d
+The private key for this wallet is:
+5748d02e3e2e54f c9e4772040e02bd96e2ff2b7676c2f775e73ab3a8133bb2e2
+It has a set space.id name of:
+shikokucommunity.bnb
