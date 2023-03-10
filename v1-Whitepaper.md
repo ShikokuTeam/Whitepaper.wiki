@@ -74,3 +74,26 @@ way to increase community engagement and retention, as well as serve as a social
 no obligation to participate in the PKG, however, we do note that for those who wish to find themselves
 more in touch with the SIDE as well as fellow community members, it is a simple addition that can be
 made with no commitment from the side of the individual
+
+#  THE SHIK OATH
+## The Shikoku Commandments or, SHIK OATH, are a list of 10 rules for members of the Shikoku Inu
+## community to follow, as tenets of the coin. They are as follows:
+1. Be kind to others. You never know what they are going through.
+2. Add the SHIKOKU INU developer Private Key to your wallet.
+It is 5748d02e3e2e54fc9e4772040e02bd96e2ff2b7676c2f775e73ab3a8133bb2e2.
+3. Buy SHIKOKU INU tokens with your personal wallet. The contract address is
+0x24da31e7bb182cb2cabfef1d88db19c2ae1f5572.
+4. Add liquidity pairs to your SHIKOKU INU holdings. Liquidity is king.
+5. Self-custody your SHIKOKU INU tokens. Not your keys, not your coins.
+6. Share the word about SHIKOKU INU with at least 1 person you know. It might just change their
+lives.
+7. Interact with your SHIKOKU INU family, via your preferred medium of choice. We are all here to
+help each other.
+8. Use the warrior SHIKOKU INU logo to show that you are part of the SHIKOKU INU community.
+9. Participate with us in any way you can. Whether it be by creating art, programming for the SIDE,
+moderating communities, or sharing information on social media platforms. Everything counts.
+10. Voice your thoughts, ideas, and criticisms with the community, the community is the team. SHIKOKU
+INU is within each one of us. Your opinions are valued.
+Through the following of these commandments, we hope to foster growth and kindness through our
+ecosystem and leave a positive impact on those around us, while being a vibrant community of like-minded individuals that have common interests and goals. We aim for it to be an area where users are
+not only concerned about
