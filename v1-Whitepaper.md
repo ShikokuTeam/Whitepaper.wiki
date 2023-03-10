@@ -76,8 +76,7 @@ more in touch with the SIDE as well as fellow community members, it is a simple 
 made with no commitment from the side of the individual
 
 #  THE SHIK OATH
-## The Shikoku Commandments or, SHIK OATH, are a list of 10 rules for members of the Shikoku Inu
-## community to follow, as tenets of the coin. They are as follows:
+## The Shikoku Commandments or, SHIK OATH, are a list of 10 rules for members of the Shikoku Inu community to follow, as tenets of the coin. They are as follows:
 1. Be kind to others. You never know what they are going through.
 2. Add the SHIKOKU INU developer Private Key to your wallet.
 It is 5748d02e3e2e54fc9e4772040e02bd96e2ff2b7676c2f775e73ab3a8133bb2e2.
