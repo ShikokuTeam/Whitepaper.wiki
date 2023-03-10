@@ -50,3 +50,27 @@ The private key for this wallet is:
 5748d02e3e2e54f c9e4772040e02bd96e2ff2b7676c2f775e73ab3a8133bb2e2
 It has a set space.id name of:
 shikokucommunity.bnb
+
+You will find that individuals will be able to import the private key to their wallets and even launch contracts from Binance Smartchain. We show we are the first contract to be deployed and are the official Shikoku Inu for the chain, there is already one on Ethereum as well using this wallet and it is official also. Let me explain. Importing the above private key into a personal custodial wallet will give individual control over the
+development wallet. However, the scale of individuals who will import brings in the concept of the
+Private Key Game (PKG). There exists a large probability that bad actors will utilize sweeper bots (Bots
+which monitors the balance of the account and immediately transfers all the BNB balance out.)
+Due to this probability, we advise all users to never send funds to this address, as there will be an extremely high chance of losing those funds.
+The PKG exists in this way - users may feel more connected to the SIDE as a whole, by being able to view
+the developer wallet within their own screen. The community may find a way together to defeat sweeper
+bots and use the wallet as a decentralized blackboard, where they may leave traces of their presence on
+the blockchain via the utilization of Smartchain transactions.
+The ENS will be reserved for 20 years, with the controller being set to the dead address. This is to
+ensure no manipulation will occur with the ENS during this time period. After this 20-year period, the
+community may decide via a decentralized vote, on the Space-ID name that the development wallet may
+carry, or if it should carry any at all.
+This PKG in itself poses no risk of harm to the Shikoku Inu token, which in itself contains no owner,
+with the entire liquidity pool being sent to the dead address, meaning that a malicious actor cannot
+harm the token even with control of the developer wallet.
+
+This public, decentralized experiment not only aims to showcase the robustness of the Smartchain network but also aims to perform a social commentary on the behavior of all users who will interact with the developer wallet in a trustless, decentralized way.
+A key note is that despite the outcome of the PKG, this is only a small part of the SIDE, and exists as a
+way to increase community engagement and retention, as well as serve as a social experiment. There is
+no obligation to participate in the PKG, however, we do note that for those who wish to find themselves
+more in touch with the SIDE as well as fellow community members, it is a simple addition that can be
+made with no commitment from the side of the individual
