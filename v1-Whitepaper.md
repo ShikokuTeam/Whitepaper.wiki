@@ -1,5 +1,5 @@
 # Introduction
-ShikToken.com is an experimental project allowing users to work together to build a truly decentralized financial community. The community is powered by the SHIK token, which is an ERC-20 token on the Ethereum blockchain. While Ethereum is a popular choice for creating smart contracts and tokens, it has limitations such as high transaction fees and slow processing times. In this whitepaper, we will explore the benefits of migrating SHIK to the Binance Smart Chain (BSC) and how the official ERC-20 SHIK developer launched this BEP-20 SHIK token, and how this will enhance the overall user experience.
+ShikToken.com is an experimental project allowing users to work together to build a truly decentralized financial community. The community is powered by the SHIK token, which is both an ERC-20 token on the Ethereum blockchain & a BEP-20 token on the Binance Smartchain. While Ethereum is a popular choice for creating smart contracts and tokens, it has limitations such as high transaction fees and slow processing times. In this whitepaper, we will explore the benefits of migrating SHIK to the Binance Smart Chain (BSC) and how the official ERC-20 SHIK developer launched this BEP-20 SHIK token, and how this will enhance the overall user experience.
 
 ## Binance Smart Chain Overview
 
@@ -23,4 +23,5 @@ Migrating SHIK to Binance Smart Chain will improve the overall user experience. 
 
 Migrating SHIK to Binance Smart Chain is a strategic move that will benefit the Shikoku.io community. BSC is a high-performance blockchain that is designed for creating decentralized applications. It has lower transaction fees and faster transaction speeds compared to Ethereum. This will enhance the user experience and make it more affordable and accessible for users to participate in liquidity provision and staking. Overall, this move will position Shikoku.io for future growth and success in the rapidly evolving decentralized finance ecosystem.
 
-What is Shikoku inu?
+# **What is Shikoku inu?**
+
