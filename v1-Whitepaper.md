@@ -21,7 +21,20 @@ Migrating SHIK to Binance Smart Chain will improve the overall user experience. 
 
 ## Conclusion
 
-Migrating SHIK to Binance Smart Chain is a strategic move that will benefit the Shikoku.io community. BSC is a high-performance blockchain that is designed for creating decentralized applications. It has lower transaction fees and faster transaction speeds compared to Ethereum. This will enhance the user experience and make it more affordable and accessible for users to participate in liquidity provision and staking. Overall, this move will position Shikoku.io for future growth and success in the rapidly evolving decentralized finance ecosystem.
+Migrating SHIK to Binance Smart Chain is a strategic move that will benefit the Shiktoken.com community. BSC is a high-performance blockchain that is designed for creating decentralized applications. It has lower transaction fees and faster transaction speeds compared to Ethereum. This will enhance the user experience and make it more affordable and accessible for users to participate in liquidity provision and staking. Overall, this move will position SHIK for future growth and success in the rapidly evolving decentralized finance ecosystem.
 
 # **What is Shikoku inu?**
 
+We would like to introduce you to Shikoku Inu (SHIK), a truly decentralized cryptocurrency on the Binance Smart Chain with 0% taxes and a renounced contract. The SHIK token was launched by the same wallet used to develop and launch the Ethereum version of SHIKOKU, ensuring continuity and transparency in its development.
+
+SHIKOKU INU is a unique cryptocurrency with a long road of global reach ahead. It has been designed to meet the growing demands of the cryptocurrency market by providing an affordable, fast, and efficient means of transaction. It has been built to provide a safe and secure environment where users can transact freely without fear of losing their investments or being taxed unfairly.
+
+One of the most significant advantages of SHIKOKU INU is its 0% tax policy. This means that there are no taxes or transaction fees involved when you trade or exchange SHIK tokens. This translates to more profits for investors, as they do not have to pay any taxes or fees that could reduce their earnings.
+
+Another key feature of SHIKOKU INU is its truly decentralized nature. Unlike other cryptocurrencies that are heavily influenced by central authorities or individuals, SHIKOKU INU is community-driven. It is powered by a network of nodes that are distributed globally, ensuring that no one individual or entity has control over the network.
+
+Furthermore, SHIKOKU INU's renounced contract ensures that the development team cannot make any changes to the smart contract, thereby guaranteeing that the token's code is transparent and immutable. This feature gives investors peace of mind, knowing that their investments are protected against malicious attacks or unethical practices.
+
+Finally, we believe that SHIKOKU INU has a long road of global reach ahead. With the growing popularity of decentralized finance and the increasing adoption of cryptocurrencies, SHIKOKU INU is well-positioned to capture a significant share of the market. As more people realize the benefits of using decentralized currencies, we expect to see a surge in demand for SHIK tokens, driving up its value and market capitalization.
+
+In conclusion, SHIKOKU INU is a cryptocurrency that offers investors a unique combination of decentralization, security, and affordability. Its 0% tax policy, renounced contract, and decentralized nature make it a highly attractive investment opportunity in today's cryptocurrency market. We invite you to join us on this exciting journey and invest in SHIKOKU INU today.
