@@ -1,3 +1,6 @@
+Table of Contents
+
+
 # Introduction
 ShikToken.com is an experimental project allowing users to work together to build a truly decentralized financial community. The community is powered by the SHIK token, which is both an ERC-20 token on the Ethereum blockchain & a BEP-20 token on the Binance Smartchain. While Ethereum is a popular choice for creating smart contracts and tokens, it has limitations such as high transaction fees and slow processing times. In this whitepaper, we will explore the benefits of migrating SHIK to the Binance Smart Chain (BSC) and how the official ERC-20 SHIK developer launched this BEP-20 SHIK token, and how this will enhance the overall user experience.
 
@@ -95,4 +98,5 @@ moderating communities, or sharing information on social media platforms. Everyt
 INU is within each one of us. Your opinions are valued.
 Through the following of these commandments, we hope to foster growth and kindness through our
 ecosystem and leave a positive impact on those around us, while being a vibrant community of like-minded individuals that have common interests and goals. We aim for it to be an area where users are
-not only concerned about
+not only concerned about price fluctuations, but have a deep concern and interest in their fellow
+community members.
